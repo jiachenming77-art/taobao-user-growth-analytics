@@ -1,0 +1,31 @@
+# Raw data is too large for GitHub. Keep it local.
+data/raw/*
+!data/raw/.gitkeep
+
+# Generated local outputs
+data/processed/*.csv
+data/processed/*.parquet
+reports/figures/*.png
+reports/figures/*.jpg
+reports/figures/*.svg
+reports/*.html
+!reports/taobao_user_growth_dashboard.html
+!reports/figures/03_user_segment_distribution.png
+!reports/figures/04_category_opportunity_ranking.png
+
+# Python / notebook cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Local environments
+.venv/
+venv/
+.env
+
+# Local release packages (uploaded as GitHub Release assets)
+dist/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db

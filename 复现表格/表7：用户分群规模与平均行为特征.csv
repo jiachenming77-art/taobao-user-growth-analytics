@@ -1,0 +1,5 @@
+user_segment,user_count,user_share_pct,avg_pv_count,avg_fav_count,avg_cart_count,avg_buy_count,avg_active_days
+01_buyer,672404,68.0577,99.34,3.12,6.39,3.00,7.30
+02_high_intent_no_buy,163568,16.5556,87.20,2.25,7.28,0.00,6.86
+03_hesitant_no_buy,92444,9.3568,66.28,4.55,0.48,0.00,6.41
+04_browse_only,59575,6.0299,41.50,0.00,0.00,0.00,5.76

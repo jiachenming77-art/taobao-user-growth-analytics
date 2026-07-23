@@ -1,0 +1,2 @@
+active_users,viewed_users,intent_users,cart_users,buyer_users,intent_and_buyer_users,intent_no_buy_users,repeat_cart_no_buy_users,buyer_user_coverage_pct,intent_user_buy_coverage_pct,intent_no_buy_share_pct,repeat_cart_share_of_intent_no_buy_pct
+987991,984105,859275,738996,672404,603263,256012,163568,68.0577,70.2060,29.7940,63.8908
